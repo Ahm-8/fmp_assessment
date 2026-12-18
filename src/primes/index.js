@@ -1,11 +1,10 @@
 const { sieveOfEratosthenes } = require('./sieveOfEratosthenes');
+const { trialDivision } = require('./trialDivision');
 
-/**
- * Every prime algorithm has the same shape: (count) => number[].
- * To add a new one, write a function with that shape and register it here.
- */
+// Each algorithm has the shape (count) => number[]. Register new ones here.
 const PRIME_ALGORITHMS = {
   sieve: sieveOfEratosthenes,
+  'trial-division': trialDivision,
 };
 
 const DEFAULT_ALGORITHM = 'sieve';
